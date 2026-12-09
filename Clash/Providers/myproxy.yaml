@@ -19,6 +19,7 @@ payload:
   - DOMAIN,cdn.ghewig.com
   - DOMAIN,cdn.kaooooo.com
   # 欧乐
+  - DOMAIN-SUFFIX,oulehdtv.tv
   - DOMAIN-SUFFIX,xiaoheimi.net
   - DOMAIN-SUFFIX,if101.tv
   - DOMAIN,cdn.ghewig.com
